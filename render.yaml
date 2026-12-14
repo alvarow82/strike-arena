@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: strike-arena
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /robots.txt
